@@ -1,0 +1,10 @@
+{
+  "realm": "AiRec",
+  "auth-server-url": "http://localhost:8080",
+  "ssl-required": "external",
+  "resource": "confidential-client",
+  "credentials": {
+    "secret": "UPsZkQq2GoSeIHHXO3ar2gJzgb2B6H32"
+  },
+  "confidential-port": 0
+}
